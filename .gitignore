@@ -1,0 +1,8 @@
+# respaldos
+*.pre*.*
+*.backup.*
+# internos (no son para el Botánico)
+INTERNO-*
+PROMPT-*
+# sin uso
+fuga.js
