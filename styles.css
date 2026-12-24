@@ -972,3 +972,5 @@ header{transition:background .3s}.scrolled header{background:#0a0a0a}
  .ch.cv .stage0{margin-bottom:16px}
  .ch.cv .stage0 .snd{left:auto;right:8px;top:auto;bottom:8px;transform:none;padding:8px 10px;font-size:11px}
 }
+#s-experiencia .car{} @media (min-width:900px) and (hover:hover) and (pointer:fine){#s-experiencia .car{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:700px) and (pointer:coarse){.ch.cv .stage0{width:min(calc(100% + 48px),max(520px,calc((100svh - 390px) * 16 / 9)))}}
