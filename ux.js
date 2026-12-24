@@ -28,7 +28,7 @@ function mark(){var mid=innerHeight*.4,b=-1;secs.forEach(function(s,i){var r=s.g
 addEventListener('scroll',function(){requestAnimationFrame(mark)},{passive:true});mark();
 
 /* ---- simulador: escenarios, restablecer, reparto ---- */
-var BASE={menu:'default',pp:0,pt:0,ppl:150,ticket:150,func:32,mcomp:0,mprecio:0,com:6,cq:'pub',tr:0,iva:16,ivac:16,otros:'default',sacm:0,mun:0,lic:0,pc:0,pat:0,patj:0,pauta:0,cont:0,reinv:0,pqp:'sh'};
+var BASE={menu:'default',pp:0,pt:0,ppl:0,ticket:150,func:32,mcomp:0,mprecio:0,com:6,cq:'pub',tr:0,iva:16,ivac:16,otros:'default',sacm:0,mun:0,lic:0,pc:0,pat:0,patj:0,pauta:0,cont:0,reinv:0,pqp:'sh'};
 var SCN={con:{ppl:100,ticket:150,func:32},base:{},opt:{ppl:150,ticket:200,func:32}};
 var scn=document.querySelector('.scn');
 function extend(a,b){var o={};for(var k in a)o[k]=a[k];for(k in b)o[k]=b[k];return o}

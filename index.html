@@ -25,7 +25,7 @@
  <div class="hx-seg" role="tablist" aria-label="Espacio"><button type="button" role="tab" aria-selected="true">primer espacio<small>febrero 2027</small></button><button type="button" role="tab" aria-selected="false">el estanque<small>después</small></button></div>
  <div class="hx-v"><video class="cvv" muted autoplay loop playsinline webkit-playsinline preload="auto" poster="assets/visual/muros-vivo.jpg" src="assets/muros-vivo.mp4"></video><button type="button" class="snd" id="snd" aria-pressed="false" aria-label="Activar sonido"><span class="sndi"></span><span class="sndt">activar sonido</span></button></div>
  <p class="hx-l" aria-live="polite">Un álbum completo, en mantas y rodeados de luz.</p>
- <dl class="hx-f"><div><dt>público</dt><dd>100 a 150</dd></div><div><dt>mallas</dt><dd>entre los troncos</dd></div><div><dt>producción</dt><dd>compacta</dd></div></dl>
+ <dl class="hx-f"><div><dt>público</dt><dd>en mantas</dd></div><div><dt>mallas</dt><dd>entre los troncos</dd></div><div><dt>producción</dt><dd>compacta</dd></div></dl>
  <p class="hx-n">Simulación conceptual.</p>
 </section>
 <div class="axl">
@@ -128,7 +128,6 @@
     <tr><td>5 láseres</td><td>Jardín</td></tr>
     <tr><td>3 servidores</td><td>Jardín</td></tr>
     <tr><td>Estructuras, spots, washes</td><td>Jardín</td></tr>
-    <tr><td>Sillas de accesibilidad</td><td>Jardín</td></tr>
     <tr><td>Mantas para el público</td><td>Ambos · a medias</td></tr>
     <tr><td>Sensores · 3 LiDAR</td><td>Listen and Fly</td></tr>
     <tr><td>Mallas holográficas 5 × 3 m</td><td>Listen and Fly</td></tr>
@@ -154,8 +153,7 @@
  <div class="wrap">
   <div class="fe">
    <div class="ctls">
-    <div class="scn" role="group" aria-label="Escenarios del simulador"><span class="k">escenario</span><button type="button" class="chip" data-scn="con">conservador</button><button type="button" class="chip" data-scn="base" aria-pressed="true">base</button><button type="button" class="chip" data-scn="opt">optimista</button><button type="button" class="rst" data-scn="reset">restablecer</button></div>
-    <div class="ctl1"><div class="lr"><span class="k">personas por función</span><span class="v" id="o-ppl"></span></div><input id="i-ppl" type="range" min="50" max="300" step="10" aria-label="Personas por función"></div>
+    <div class="ctl1"><div class="lr"><span class="k">personas por función</span><span class="v" id="o-ppl"></span></div><input id="i-ppl" type="range" min="0" max="300" step="10" aria-label="Personas por función"></div>
     <div class="ctl1"><div class="lr"><span class="k">boleto</span><span class="fld"><i>$</i><input id="i-ticket" type="number" min="0" inputmode="numeric" aria-label="Precio del boleto"></span></div><div class="seg" id="c-ticket"></div></div>
     <div class="ctl1"><div class="lr"><span class="k">funciones</span><span class="fld"><input id="i-func" type="number" min="1" inputmode="numeric" aria-label="Número de funciones"></span></div><div class="seg" id="c-func"></div></div>
     <div class="ctl1"><div class="lr"><span class="k">IVA · por decidir</span><span class="v" id="o-iva"></span></div><div class="seg" id="c-iva"></div><p class="note">Incluido en el precio del boleto.</p></div>

@@ -2,8 +2,8 @@
 (function(){
 var box=document.querySelector('.hx');if(!box)return;
 var v=box.querySelector('video'),tabs=[].slice.call(box.querySelectorAll('.hx-seg button')),line=box.querySelector('.hx-l'),dd=box.querySelectorAll('.hx-f dd'),cur=0;
-var E=[{src:'muros-vivo',l:'Un álbum completo, en mantas y rodeados de luz.',f:['100 a 150','entre los troncos','compacta']},
-       {src:'estanque-vivo',l:'La misma noche, en grande, alrededor del agua.',f:['más amplio','de 5 × 3 m','mayor']}];
+var E=[{src:'muros-vivo',l:'Un álbum completo, en mantas y rodeados de luz.',f:['en mantas','entre los troncos','compacta']},
+       {src:'estanque-vivo',l:'La misma noche, en grande, alrededor del agua.',f:['en mantas','de 5 × 3 m','más robusta']}];
 function play(){var p=v.play();if(p&&p.catch)p.catch(function(){})}
 function go(i){if(i===cur||!E[i])return;cur=i;
  v.poster='assets/visual/'+E[i].src+'.jpg';v.src='assets/'+E[i].src+'.mp4';play();

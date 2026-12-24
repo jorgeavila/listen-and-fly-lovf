@@ -4,7 +4,7 @@ var $=function(i){return document.getElementById(i)};
 var fm=new Intl.NumberFormat('es-MX',{maximumFractionDigits:0});
 var MENU=[['Copa de vino · La Cava',120,25],['Picnic · La Auténtica',480,6],['Pizza',180,15],['Tabla de quesos',280,8],['Olivas',70,10],['Cacahuates',45,15],['Bebidas sin alcohol',50,30]];
 function menuCopy(){return [];return MENU.map(function(r){return {n:r[0],p:r[1],c:r[2]}})}
-var S={menu:menuCopy(),pp:0,pt:0,ppl:150,ticket:150,func:32,mcomp:0,mprecio:0,com:6,cq:'pub',tr:0,iva:16,ivac:16,otros:[],sacm:0,mun:0,lic:0,pc:0,pat:0,patj:0,pauta:0,cont:0,reinv:0,pqp:'sh'};
+var S={menu:menuCopy(),pp:0,pt:0,ppl:0,ticket:150,func:32,mcomp:0,mprecio:0,com:6,cq:'pub',tr:0,iva:16,ivac:16,otros:[],sacm:0,mun:0,lic:0,pc:0,pat:0,patj:0,pauta:0,cont:0,reinv:0,pqp:'sh'};
 function m(v){return (v<0?'−$':'$')+fm.format(Math.abs(Math.round(v)))}
 function seg(id,key,arr,fmt){var el=$(id);arr.forEach(function(v){var b=document.createElement('button');b.type='button';b.textContent=fmt(v);b.dataset.v=v;b.onclick=function(){S[key]=v;var i=$('i-'+key);if(i)i.value=v;calc()};el.appendChild(b)})}
 seg('c-ticket','ticket',[100,150,200,250],function(v){return '$'+v});
@@ -30,7 +30,7 @@ var oa=$('ot-add');if(oa)oa.onclick=function(){S.otros.push({n:'',v:0});otrosR()
 var ci=$("c-iva");if(ci)[[0,"sin IVA"],[8,"8%"],[16,"16%"]].forEach(function(o){var b=document.createElement("button");b.type="button";b.textContent=o[1];b.dataset.v=o[0];b.onclick=function(){S.iva=S.ivac=o[0];["iva","ivac"].forEach(function(k){var i=$("i-"+k);if(i)i.value=o[0]});calc()};ci.appendChild(b)});
 function calc(){
  [['c-ticket','ticket'],['c-func','func']].forEach(function(p){[].forEach.call($(p[0]).children,function(b){b.setAttribute('aria-pressed',+b.dataset.v===S[p[1]])})});
- $('o-ppl').textContent=S.ppl;
+ $('o-ppl').textContent=S.ppl||'por definir';
  if(ci){[].forEach.call(ci.children,function(b){b.setAttribute('aria-pressed',+b.dataset.v===S.iva&&S.iva===S.ivac)});$('o-iva').textContent=S.iva===S.ivac?(S.iva?S.iva+'% incluido':'sin IVA'):'boleto '+S.iva+'% · merch '+S.ivac+'%'}
  var asisG=S.ppl*S.func, asisP=S.pp*S.func, asis=asisG+asisP, brutaP=asisP*S.pt, bruta=asisG*S.ticket+brutaP;
  var otros=S.otros.reduce(function(a,r){return a+r.v},0), ivaT=bruta*S.iva/(100+S.iva);
