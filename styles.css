@@ -771,24 +771,34 @@ footer .cr{color:rgba(242,242,242,.62)}
 /* logo de Listen and Fly en la sección 01 */
 .sec>.wrap>.lf01{display:block;width:clamp(170px,24vw,320px);height:auto;margin:clamp(12px,2vw,28px) auto clamp(32px,4vw,64px);justify-self:center}
 
-/* videos de temporada */
-.pv{position:relative;margin:36px 0 0}.pv video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
-.pvb{position:absolute;right:10px;bottom:10px;padding:9px 12px;background:rgba(10,10,10,.6);border:1px solid rgba(184,240,181,.5);color:var(--gr)}
-
-#produccion .tw{margin-top:36px}
-
-/* temporadas */
-.tmp{min-width:0;margin-top:24px}
-.tmp-t{display:flex;gap:8px}
-.tmp-t button{flex:1;padding:13px 8px;background:none;border:1px solid rgba(255,255,255,.18);color:var(--mu);font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-.tmp-t button[aria-selected="true"]{border-color:var(--gr);color:var(--gr)}
-.tmp-s{display:flex;align-items:flex-start;gap:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;transition:height .3s}
-.tmp-s::-webkit-scrollbar{display:none}
-.tmp-p{flex:0 0 100%;min-width:0;box-sizing:border-box;padding:0 1px;scroll-snap-align:start;scroll-snap-stop:always}
-.tmp-h{margin:32px 0 0;font-size:28px;text-transform:uppercase}
-.tmp-go{margin-top:28px;color:var(--gr);text-align:right}
-.tmp .stage{touch-action:none}
 @media(max-width:760px){
  #lanzamiento .lzc{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;scrollbar-width:none}
  #lanzamiento .lzs{flex:0 0 82%;scroll-snap-align:start;margin:0}
 }
+
+#produccion .tw{margin-top:36px}
+.sidx{display:none!important}
+.hx{max-width:980px;margin:0 auto;padding:96px 18px 28px;text-align:center}
+.hx-t{display:flex;justify-content:center;margin:0}.hx-t img{width:min(230px,58vw);height:auto}
+.ax-b .ctl1 .lr .v{white-space:nowrap;font-size:14px}
+.hx-k,.hx-n{margin:10px 0 0;color:var(--mu);font:500 11px/1.5 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
+.hx-seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:18px 0 10px;padding:4px;border:1px solid rgba(255,255,255,.16);border-radius:999px}
+.hx-seg button{padding:9px 6px;border:0;border-radius:999px;background:none;color:var(--mu);font:500 13px/1.2 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.hx-seg small{display:block;margin-top:2px;font-size:10px;opacity:.7}
+.hx-seg button[aria-selected="true"]{background:var(--gr);color:#0a0a0a}
+.hx-v{position:relative;margin:0 -18px;touch-action:pan-y}
+.hx-v video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.hx-l{margin:18px auto 0;max-width:30ch;font-size:19px;line-height:1.35}
+.hx-f{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0 0;border-block:1px solid rgba(255,255,255,.14)}
+.hx-f div{padding:12px 4px}.hx-f div+div{border-left:1px solid rgba(255,255,255,.14)}
+.hx-f dt{color:var(--gr);font:500 10px/1.4 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
+.hx-f dd{margin:4px 0 0;font-size:15px;line-height:1.25}
+.axl{max-width:980px;margin:0 auto;padding:8px 18px 70px}
+.ax{border-bottom:1px solid rgba(255,255,255,.14);scroll-margin-top:80px}
+.ax>details>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;cursor:pointer;list-style:none;font-size:19px;text-transform:uppercase;font-weight:600}
+.ax>details>summary::-webkit-details-marker{display:none}
+.ax>details>summary small{display:block;margin-top:5px;color:var(--mu);font:400 11px/1.4 "IBM Plex Mono",monospace;letter-spacing:.1em}
+.ax>details>summary::after{content:"+";color:var(--gr);font:300 28px/1 "IBM Plex Mono",monospace}
+.ax>details[open]>summary::after{content:"−"}
+.ax-b{padding:0 0 32px;min-width:0}
+.ax-b .wrap{padding-inline:0}
