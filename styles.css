@@ -967,3 +967,8 @@ header{transition:background .3s}.scrolled header{background:#0a0a0a}
  .que{margin:0 0 16px;text-shadow:0 1px 10px #000}.que strong{font-size:30px}.ch-in>.que p,.que p{max-width:52ch;color:#f2f2f2}
  .ch.cv .stage0::after{background:linear-gradient(180deg,rgba(10,10,10,.7),transparent 22%,transparent 45%,rgba(10,10,10,.92) 78%)}
 }
+/* primero la imagen, con la explicación pegada abajo */
+@media not all and (orientation:landscape) and (min-width:700px) and (hover:hover) and (pointer:fine){
+ .ch.cv .stage0{margin-bottom:16px}
+ .ch.cv .stage0 .snd{left:auto;right:8px;top:auto;bottom:8px;transform:none;padding:8px 10px;font-size:11px}
+}
