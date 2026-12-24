@@ -771,11 +771,24 @@ footer .cr{color:rgba(242,242,242,.62)}
 /* logo de Listen and Fly en la sección 01 */
 .sec>.wrap>.lf01{display:block;width:clamp(170px,24vw,320px);height:auto;margin:clamp(12px,2vw,28px) auto clamp(32px,4vw,64px);justify-self:center}
 
-/* piloto */
+/* videos de temporada */
 .pv{position:relative;margin:36px 0 0}.pv video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
-.pvb,.mqv button{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
 .pvb{position:absolute;right:10px;bottom:10px;padding:9px 12px;background:rgba(10,10,10,.6);border:1px solid rgba(184,240,181,.5);color:var(--gr)}
-.mqb{margin-top:18px;border:1px solid var(--ln);background:radial-gradient(ellipse at 50% 30%,#17122a,#0a0a0a 70%)}
-#mq{display:block;width:100%;height:clamp(300px,56vw,540px);touch-action:pan-y;cursor:grab}
-.mqv{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.mqv button{padding:10px 14px;background:transparent;border:1px solid var(--ln);color:var(--mu)}
-.mqv button[aria-pressed="true"]{border-color:var(--gr);color:var(--gr)}
+
+#produccion .tw{margin-top:36px}
+
+/* temporadas */
+.tmp{min-width:0;margin-top:24px}
+.tmp-t{display:flex;gap:8px}
+.tmp-t button{flex:1;padding:13px 8px;background:none;border:1px solid rgba(255,255,255,.18);color:var(--mu);font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.tmp-t button[aria-selected="true"]{border-color:var(--gr);color:var(--gr)}
+.tmp-s{display:flex;align-items:flex-start;gap:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;transition:height .3s}
+.tmp-s::-webkit-scrollbar{display:none}
+.tmp-p{flex:0 0 100%;min-width:0;box-sizing:border-box;padding:0 1px;scroll-snap-align:start;scroll-snap-stop:always}
+.tmp-h{margin:32px 0 0;font-size:28px;text-transform:uppercase}
+.tmp-go{margin-top:28px;color:var(--gr);text-align:right}
+.tmp .stage{touch-action:none}
+@media(max-width:760px){
+ #lanzamiento .lzc{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;scrollbar-width:none}
+ #lanzamiento .lzs{flex:0 0 82%;scroll-snap-align:start;margin:0}
+}
