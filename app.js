@@ -92,17 +92,10 @@ cs.forEach(function(c){var d=+c.dataset.d;c.style.transform='translate3d('+(-tx*
   }
   function setSound(on){
     v.muted=!on;
-    if(on){v.volume=1;var p=v.play();if(p&&p.catch)p.catch(function(){v.muted=true;sync();});}
+    if(on){v.volume=1;var p=v.play();if(p&&p.catch)p.catch(function(){v.muted=true;v.play();sync();});}
     sync();
   }
   b.addEventListener('click',function(e){e.stopPropagation();touched=true;setSound(v.muted);});
-  function first(e){
-    if(touched)return;touched=true;
-    if(e.target.closest&&e.target.closest('#snd'))return;
-    setSound(true);
-  }
-  document.addEventListener('pointerdown',first,{once:true,capture:true});
-  document.addEventListener('keydown',first,{once:true,capture:true});
   sync();
 })();
 
