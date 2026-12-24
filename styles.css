@@ -881,3 +881,40 @@ header{transition:background .3s}.scrolled header{background:#0a0a0a}
 .pasos li::before{content:"";position:absolute;left:-7px;top:2px;width:12px;height:12px;border-radius:50%;background:var(--gr)}
 .pasos strong{display:block;margin-top:6px;font-size:19px}
 .pasos p{margin:6px 0 0;font-size:15px;line-height:1.45;color:#cfcfcf}
+/* celular: sin onda de fondo, calendario limpio, "+" completo */
+.bg svg,.bg .dot,.bg .cx{display:none!important}
+.lfp header .tg{margin-left:max(10px,env(safe-area-inset-left))}
+@media (max-width:600px){
+ .card{flex-basis:88%;padding:16px 14px}
+ .card .cal .cal-g{grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+ .card .cal .cd{min-height:0;height:auto;aspect-ratio:1;padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+ .card .cal .cd>:not(b){display:none!important}
+ .card .cal .dw{text-align:center;letter-spacing:0;padding-inline:0}
+}
+@media (max-width:760px){
+.sh-b .fe,.sh-b .ctls,.sh-b .ctl1,.sh-b .res,.sh-b .mt{min-width:0;max-width:100%}
+.sh-b .fe{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.sh-b .seg{flex-wrap:wrap;max-width:100%}
+.sh-b .pals{flex-wrap:wrap;max-width:100%}
+.sh-b .ag{max-width:100%;white-space:normal}
+.sh-b input,.sh-b select{max-width:100%}
+}
+@media (max-width:360px){.sh-b label{flex-wrap:wrap;min-width:0}.sh-b .fld{max-width:100%;min-width:0}.sh-b .fld input,.sh-b .fld select{min-width:0;width:100%}}
+
+.card .cal .cd{min-height:0;aspect-ratio:1;padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card .cal .cd>:not(b){display:none!important}
+.card .cal .cal-g{grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.card .cal .dw{text-align:center;letter-spacing:0;padding-inline:0}
+.card .agenda,.card .cal{display:block}
+/* computadora: todo a la vista, sin deslizar de lado */
+@media (min-width:900px){
+ .ch .sh-b{max-width:1120px;width:100%;margin-inline:auto}
+ .car{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;margin:0;padding:0}
+ #s-experiencia .car,#s-lanzamiento .car{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #s-produccion .car{grid-template-columns:repeat(6,minmax(0,1fr))}
+ #s-produccion .card{grid-column:span 2}
+ #s-produccion .card:nth-child(n+4){grid-column:span 3}
+ .puntos{display:none}
+}
+.sh-b .ctl1.wide .ag{display:flex;flex-direction:column;gap:12px;align-items:stretch}
+.sh-b .ctl1.wide .ag label{display:flex;justify-content:space-between;align-items:center;gap:12px}
