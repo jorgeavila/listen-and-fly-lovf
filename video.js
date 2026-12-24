@@ -1,4 +1,4 @@
-/* un solo video: los muros / el estanque (botones o swipe) */
+/* un solo video: primer espacio / el estanque (botones o swipe) */
 (function(){
 var box=document.querySelector('.hx');if(!box)return;
 var v=box.querySelector('video'),tabs=[].slice.call(box.querySelectorAll('.hx-seg button')),line=box.querySelector('.hx-l'),dd=box.querySelectorAll('.hx-f dd'),cur=0;
