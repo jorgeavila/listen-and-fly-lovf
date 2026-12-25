@@ -976,3 +976,11 @@ header{transition:background .3s}.scrolled header{background:#0a0a0a}
 @media (min-width:700px) and (pointer:coarse){.ch.cv .stage0{width:min(calc(100% + 48px),max(520px,calc((100svh - 390px) * 16 / 9)))}}
 .ch[hidden]{display:none!important}
 @media (min-width:1200px) and (hover:hover) and (pointer:fine){#s-programacion .car{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* programación: enero y febrero lado a lado */
+.cal-g .cd.nil{border:0;background:none}
+#c-func button{white-space:nowrap}
+@media (min-width:900px) and (hover:hover) and (pointer:fine){#s-programacion .car{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1120px;margin-left:auto;margin-right:auto}}
+.cal-s{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#c-func{display:flex;width:100%}
+#c-func button{flex:1 1 0;min-width:0;padding-left:4px;padding-right:4px;font-size:12px}
+.cal-s{margin-top:16px}

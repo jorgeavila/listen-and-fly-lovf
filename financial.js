@@ -8,7 +8,7 @@ var S={menu:menuCopy(),pp:0,pt:0,ppl:0,ticket:150,func:44,mcomp:0,mprecio:0,com:
 function m(v){return (v<0?'−$':'$')+fm.format(Math.abs(Math.round(v)))}
 function seg(id,key,arr,fmt){var el=$(id);arr.forEach(function(v){var b=document.createElement('button');b.type='button';b.textContent=fmt(v);b.dataset.v=v;b.onclick=function(){S[key]=v;var i=$('i-'+key);if(i)i.value=v;calc()};el.appendChild(b)})}
 seg('c-ticket','ticket',[100,150,200,250],function(v){return '$'+v});
-seg('c-func','func',[12,32,44],function(v){return v});
+seg('c-func','func',[12,32,44],function(v){return {12:'ene · 12',32:'feb · 32',44:'total · 44'}[v]});
 function menu(){var el=$('c-menu');if(!el)return;el.innerHTML='';S.menu.forEach(function(r,i){
  var row=document.createElement('div');row.className='mnr';
  row.innerHTML='<input class="mnn" type="text" aria-label="Producto"><span class="fld"><i>$</i><input class="mnp" type="number" min="0" inputmode="numeric" aria-label="Precio"></span><span class="fld"><input class="mnc" type="number" min="0" max="100" step="0.5" inputmode="decimal" aria-label="Porcentaje que compra"><i>%</i></span><span class="mnv num"></span><button type="button" class="mnx" aria-label="Quitar producto">×</button>';
