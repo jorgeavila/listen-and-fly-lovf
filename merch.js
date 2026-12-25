@@ -66,7 +66,7 @@ function dLF(x,p,R,W,H){x.fillStyle=p.bg;x.fillRect(0,0,W,H);
  grain(x,W,H,.35);
  glowLine(x,W,H,p,.66,[rgba(p.out,.35),rgba(p.dark,.9)]);
  weave(x,W,H,R,.1);
- monoC(x,'PRIMERA TEMPORADA · 2027',W/2,52,11,rgba(p.ink,.85));
+ monoC(x,'2027',W/2,52,11,rgba(p.ink,.85));
  var lw=600,lh=lw*162/700;x.save();x.shadowColor=rgba(p.haze,.55);x.shadowBlur=28;x.drawImage(gradTint(LAF,700,162,[p.in,'#ffffff',p.out]),W/2-lw/2,H*.27,lw,lh);x.restore();
  monoC(x,'UN ÁLBUM COMPLETO, DE PRINCIPIO A FIN',W/2,H*.27+lh+34,11,rgba(p.ink,.9));
  star(x,p.acc,W/2-lw/2-6,H*.27+8,26);star(x,p.acc,W/2+lw/2+4,H*.27+lh-6,22);
