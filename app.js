@@ -92,10 +92,13 @@ cs.forEach(function(c){var d=+c.dataset.d;c.style.transform='translate3d('+(-tx*
   }
   function setSound(on){
     v.muted=!on;
-    if(on){v.volume=1;var p=v.play();if(p&&p.catch)p.catch(function(){v.muted=true;v.play();sync();});}
+    if(on){try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+      v.volume=1;var p=v.play();if(p&&p.catch)p.catch(function(){v.muted=true;v.play();sync();});}
     sync();
   }
   b.addEventListener('click',function(e){e.stopPropagation();touched=true;setSound(v.muted);});
+  /* tocar el video también prende o apaga el sonido */
+  v.parentNode.addEventListener('click',function(e){if(!e.target.closest('button'))setSound(v.muted);});
   sync();
 })();
 
